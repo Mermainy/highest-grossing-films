@@ -27,8 +27,8 @@
     }
 
     #legend-panel {
-      width: 140px;
-      min-width: 140px;
+      width: 220px;
+      min-width: 220px;
       height: 100%;
       display: flex;
       flex-direction: column;
@@ -72,13 +72,13 @@
     }
 
     #legend-markers {
-      position: absolute;
-      left: 26px;
-      top: 0;
-      width: 95px;
-      height: 360px;
-      pointer-events: none;
-    }
+    position: absolute;
+    left: 30px;
+    top: 0;
+    width: 140px;
+    height: 360px;
+    pointer-events: none;
+  }
 
     .legend-marker {
       position: absolute;
@@ -509,35 +509,28 @@
     }
 
     function renderLegendMarkers(values) {
-      const markers = document.getElementById("legend-markers");
-      const barHeight = 360;
-      markers.innerHTML = "";
+  const markers = document.getElementById("legend-markers");
+  const barHeight = 360;
+  markers.innerHTML = "";
 
-      if (!values.length) return;
+  if (!values.length) return;
 
-      const minValue = Math.min(...values);
-      const maxValue = Math.max(...values);
-      const medianValue = median(values);
+  const minValue = Math.min(...values);
+  const maxValue = Math.max(...values);
 
-      const markerData = [
-        { value: maxValue, y: 0 },
-        {
-          value: medianValue,
-          y: maxValue === minValue
-            ? barHeight / 2
-            : (1 - (medianValue - minValue) / (maxValue - minValue)) * barHeight
-        },
-        { value: minValue, y: barHeight }
-      ];
+  const markerData = [
+    { value: maxValue, y: 0 },
+    { value: minValue, y: barHeight }
+  ];
 
-      markerData.forEach(item => {
-        const marker = document.createElement("div");
-        marker.className = "legend-marker";
-        marker.style.top = `${item.y}px`;
-        marker.textContent = formatMoney(item.value);
-        markers.appendChild(marker);
-      });
-    }
+  markerData.forEach(item => {
+    const marker = document.createElement("div");
+    marker.className = "legend-marker";
+    marker.style.top = `${item.y}px`;
+    marker.textContent = formatMoney(item.value);
+    markers.appendChild(marker);
+  });
+}
 
     function updateDualFill(minInput, maxInput, fillEl) {
       const min = Number(minInput.min);
