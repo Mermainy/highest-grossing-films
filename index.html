@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Highest Grossing Films Across the Globe</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      overflow: hidden;
+    }
+
+    #app {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      flex-direction: row;
+      background: #ffffff;
+    }
+
+    #legend-panel {
+      width: 140px;
+      min-width: 140px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-sizing: border-box;
+      padding: 20px 10px;
+      background: #ffffff;
+    }
+
+    #legend-title {
+      font-size: 12px;
+      margin-bottom: 10px;
+      color: #333;
+      text-align: center;
+      text-transform: lowercase;
+    }
+
+    #legend-wrap {
+      display: flex;
+      flex-direction: row;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    #legend-bar-container {
+      position: relative;
+      width: 22px;
+      height: 360px;
+    }
+
+    #legend-bar {
+      width: 22px;
+      height: 360px;
+      border-radius: 12px;
+      background: linear-gradient(to top, #4f8df7 0%, #f15b5b 100%);
+      border: 1px solid #ddd;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    #legend-markers {
+      position: absolute;
+      left: 26px;
+      top: 0;
+      width: 95px;
+      height: 360px;
+      pointer-events: none;
+    }
+
+    .legend-marker {
+      position: absolute;
+      left: 0;
+      font-size: 10px;
+      color: #333;
+      white-space: nowrap;
+      line-height: 1;
+      transform: translateY(-50%);
+    }
+
+    .legend-marker::before {
+      content: "";
+      position: absolute;
+      left: -8px;
+      top: 50%;
+      width: 6px;
+      height: 1px;
+      background: #666;
+      transform: translateY(-50%);
+    }
+
+    #main {
+      flex: 1;
+      height: 100%;
+      position: relative;
+      background: #ffffff;
+    }
+
+    #title {
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      font-size: clamp(18px, 2.2vw, 28px);
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: #1f2a44;
+      pointer-events: none;
+      text-align: center;
+      text-transform: lowercase;
+      max-width: 70%;
+      line-height: 1.2;
+      animation: floatTitle 3s ease-in-out infinite;
+      text-shadow: 0 2px 8px rgba(79, 141, 247, 0.15);
+    }
+
+    @keyframes floatTitle {
+      0% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(-3px); }
+      100% { transform: translateX(-50%) translateY(0); }
+    }
+
+    svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      background: #ffffff;
+    }
+
+    .country {
+      fill: #dfeee7;
+      stroke: #ffffff;
+      stroke-width: 0.8px;
+    }
+
+    .dot {
+      stroke: #ffffff;
+      stroke-width: 1.3px;
+      cursor: pointer;
+      transition: r 0.15s ease, opacity 0.15s ease;
+      opacity: 0.95;
+    }
+
+    .dot:hover {
+      opacity: 1;
+    }
+
+    #tooltip {
+      position: absolute;
+      z-index: 20;
+      min-width: 240px;
+      max-width: 300px;
+      background: rgba(255, 255, 255, 0.97);
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      padding: 14px 16px;
+      font-size: 14px;
+      color: #222;
+      display: none;
+      line-height: 1.45;
+      box-sizing: border-box;
+      pointer-events: none;
+    }
+
+    #tooltip .film-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    #tooltip .row {
+      margin-bottom: 4px;
+    }
+
+    #tooltip .label {
+      font-weight: 700;
+    }
+
+    #filters-panel {
+      width: 260px;
+      min-width: 260px;
+      height: 100%;
+      box-sizing: border-box;
+      padding: 24px 18px;
+      background: #ffffff;
+      border-left: 1px solid #f0f0f0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 22px;
+    }
+
+    .filter-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .filter-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1f2a44;
+      text-transform: lowercase;
+    }
+
+    .filter-subtitle {
+      font-size: 12px;
+      color: #666;
+    }
+
+    .range-values {
+      font-size: 12px;
+      color: #333;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dual-range {
+      position: relative;
+      height: 38px;
+      width: 100%;
+    }
+
+    .dual-range-track,
+    .dual-range-fill {
+      position: absolute;
+      top: 18px;
+      height: 4px;
+      border-radius: 999px;
+    }
+
+    .dual-range-track {
+      left: 0;
+      right: 0;
+      background: #dfe5f0;
+    }
+
+    .dual-range-fill {
+      background: #4f8df7;
+    }
+
+    .dual-range input[type="range"] {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 38px;
+      margin: 0;
+      background: none;
+      pointer-events: none;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .dual-range input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2px solid #4f8df7;
+      cursor: pointer;
+      pointer-events: auto;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+    }
+
+    .dual-range input[type="range"]::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2px solid #4f8df7;
+      cursor: pointer;
+      pointer-events: auto;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+    }
+
+    .dual-range input[type="range"]::-webkit-slider-runnable-track {
+      height: 4px;
+      background: transparent;
+    }
+
+    .dual-range input[type="range"]::-moz-range-track {
+      height: 4px;
+      background: transparent;
+    }
+
+    #reset-filters {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border: 1px solid #d5dbe8;
+      background: #f7f9fe;
+      color: #1f2a44;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    #reset-filters:hover {
+      background: #eef3ff;
+    }
+
+    #visible-count {
+      font-size: 12px;
+      color: #666;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <aside id="legend-panel">
+      <div id="legend-title">box office</div>
+      <div id="legend-wrap">
+        <div id="legend-bar-container">
+          <div id="legend-bar"></div>
+          <div id="legend-markers"></div>
+        </div>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div id="title">highest grossing films across the globe</div>
+      <svg id="map"></svg>
+      <div id="tooltip"></div>
+    </main>
+
+    <aside id="filters-panel">
+      <div class="filter-block">
+        <div class="filter-title">filter by year</div>
+        <div class="filter-subtitle">show films within a release year range</div>
+
+        <div class="dual-range" id="year-range">
+          <div class="dual-range-track"></div>
+          <div class="dual-range-fill" id="year-fill"></div>
+          <input id="year-min" type="range">
+          <input id="year-max" type="range">
+        </div>
+
+        <div class="range-values">
+          <span id="year-min-value">-</span>
+          <span id="year-max-value">-</span>
+        </div>
+      </div>
+
+      <div class="filter-block">
+        <div class="filter-title">filter by box office range</div>
+        <div class="filter-subtitle">show films inside the selected revenue range</div>
+
+        <div class="dual-range" id="box-range">
+          <div class="dual-range-track"></div>
+          <div class="dual-range-fill" id="box-fill"></div>
+          <input id="box-office-min" type="range">
+          <input id="box-office-max" type="range">
+        </div>
+
+        <div class="range-values">
+          <span id="box-office-min-value">-</span>
+          <span id="box-office-max-value">-</span>
+        </div>
+      </div>
+
+      <button id="reset-filters" type="button">reset filters</button>
+      <div id="visible-count"></div>
+    </aside>
+  </div>
+
+  <script>
+    const FILMS_JSON_URL = "./films.json";
+    const WORLD_GEOJSON_URL = "https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson";
+
+    const countryNameAliases = {
+      "United States": "USA",
+      "United Kingdom": "United Kingdom",
+      "China": "China",
+      "Japan": "Japan",
+      "Germany": "Germany",
+      "France": "France",
+      "Italy": "Italy",
+      "New Zealand": "New Zealand",
+      "Czech Republic": "Czech Republic",
+      "Hong Kong": "Hong Kong"
+    };
+
+    function parsePgTextArray(value) {
+      if (!value || typeof value !== "string") return [];
+      const trimmed = value.trim();
+
+      if (!trimmed.startsWith("{") || !trimmed.endsWith("}")) {
+        return [trimmed];
+      }
+
+      const inner = trimmed.slice(1, -1).trim();
+      if (!inner) return [];
+
+      const result = [];
+      let current = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < inner.length; i++) {
+        const ch = inner[i];
+
+        if (ch === '"' && inner[i - 1] !== "\\") {
+          inQuotes = !inQuotes;
+          continue;
+        }
+
+        if (ch === "," && !inQuotes) {
+          result.push(current.trim());
+          current = "";
+          continue;
+        }
+
+        current += ch;
+      }
+
+      if (current.length > 0) {
+        result.push(current.trim());
+      }
+
+      return result.map(s => s.replace(/\\"/g, '"').trim());
+    }
+
+    function normalizeCountryName(name) {
+      return countryNameAliases[name] || name;
+    }
+
+    function formatMoney(value) {
+      const num = Number(value || 0);
+      return new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: "USD",
+        maximumFractionDigits: 0
+      }).format(num);
+    }
+
+    function dotColor(value, min, max) {
+      const t = max === min ? 0.5 : (value - min) / (max - min);
+      return d3.interpolateRgb("#4f8df7", "#f15b5b")(t);
+    }
+
+    function hashString(str) {
+      let h = 0;
+      for (let i = 0; i < str.length; i++) {
+        h = ((h << 5) - h + str.charCodeAt(i)) | 0;
+      }
+      return Math.abs(h);
+    }
+
+    function median(values) {
+      if (!values.length) return null;
+      const sorted = [...values].sort((a, b) => a - b);
+      const mid = Math.floor(sorted.length / 2);
+      return sorted.length % 2
+        ? sorted[mid]
+        : (sorted[mid - 1] + sorted[mid]) / 2;
+    }
+
+    function buildFilmObjects(rows) {
+      return rows.map(row => {
+        const countries = parsePgTextArray(row.countries);
+        const directors = parsePgTextArray(row.directors);
+
+        return {
+          ...row,
+          countriesList: countries,
+          directorsList: directors,
+          primaryCountry: countries[0] || "Unknown",
+          box_office_num: Number(row.box_office || 0),
+          release_year_num: Number(row.release_year)
+        };
+      });
+    }
+
+    function positionTooltipInside(mainRect, tooltipEl, x, y, margin = 12) {
+      const tooltipWidth = tooltipEl.offsetWidth;
+      const tooltipHeight = tooltipEl.offsetHeight;
+
+      let left = x + 14;
+      let top = y + 14;
+
+      const maxLeft = mainRect.width - tooltipWidth - margin;
+      const maxTop = mainRect.height - tooltipHeight - margin;
+
+      if (left > maxLeft) left = maxLeft;
+      if (top > maxTop) top = maxTop;
+      if (left < margin) left = margin;
+      if (top < margin) top = margin;
+
+      tooltipEl.style.left = `${left}px`;
+      tooltipEl.style.top = `${top}px`;
+    }
+
+    function renderLegendMarkers(values) {
+      const markers = document.getElementById("legend-markers");
+      const barHeight = 360;
+      markers.innerHTML = "";
+
+      if (!values.length) return;
+
+      const minValue = Math.min(...values);
+      const maxValue = Math.max(...values);
+      const medianValue = median(values);
+
+      const markerData = [
+        { value: maxValue, y: 0 },
+        {
+          value: medianValue,
+          y: maxValue === minValue
+            ? barHeight / 2
+            : (1 - (medianValue - minValue) / (maxValue - minValue)) * barHeight
+        },
+        { value: minValue, y: barHeight }
+      ];
+
+      markerData.forEach(item => {
+        const marker = document.createElement("div");
+        marker.className = "legend-marker";
+        marker.style.top = `${item.y}px`;
+        marker.textContent = formatMoney(item.value);
+        markers.appendChild(marker);
+      });
+    }
+
+    function updateDualFill(minInput, maxInput, fillEl) {
+      const min = Number(minInput.min);
+      const max = Number(minInput.max);
+      const minValue = Number(minInput.value);
+      const maxValue = Number(maxInput.value);
+
+      const left = ((minValue - min) / (max - min)) * 100;
+      const right = ((maxValue - min) / (max - min)) * 100;
+
+      fillEl.style.left = `${left}%`;
+      fillEl.style.width = `${right - left}%`;
+    }
+
+    async function init() {
+      try {
+        const svg = d3.select("#map");
+        const main = document.getElementById("main");
+        const tooltip = document.getElementById("tooltip");
+
+        const yearMinInput = document.getElementById("year-min");
+        const yearMaxInput = document.getElementById("year-max");
+        const yearMinLabel = document.getElementById("year-min-value");
+        const yearMaxLabel = document.getElementById("year-max-value");
+        const yearFill = document.getElementById("year-fill");
+
+        const boxMinInput = document.getElementById("box-office-min");
+        const boxMaxInput = document.getElementById("box-office-max");
+        const boxMinLabel = document.getElementById("box-office-min-value");
+        const boxMaxLabel = document.getElementById("box-office-max-value");
+        const boxFill = document.getElementById("box-fill");
+
+        const resetButton = document.getElementById("reset-filters");
+        const visibleCount = document.getElementById("visible-count");
+
+        const width = main.clientWidth;
+        const height = main.clientHeight;
+
+        svg.attr("viewBox", `0 0 ${width} ${height}`);
+
+        const g = svg.append("g");
+        const mapLayer = g.append("g");
+        const dotsLayer = g.append("g");
+
+        const [filmsRaw, worldGeo] = await Promise.all([
+          fetch(FILMS_JSON_URL).then(r => {
+            if (!r.ok) throw new Error("Could not load films.json");
+            return r.json();
+          }),
+          d3.json(WORLD_GEOJSON_URL)
+        ]);
+
+        if (!worldGeo || !worldGeo.features) {
+          throw new Error("Could not load world GeoJSON");
+        }
+
+        const filmObjects = buildFilmObjects(filmsRaw);
+
+        const allBoxValues = filmObjects.map(d => d.box_office_num);
+        const globalMinBox = Math.floor(d3.min(allBoxValues));
+        const globalMaxBox = Math.ceil(d3.max(allBoxValues));
+
+        const allYears = filmObjects
+          .map(d => d.release_year_num)
+          .filter(Number.isFinite);
+
+        const globalMinYear = Math.min(...allYears);
+        const globalMaxYear = Math.max(...allYears);
+
+        boxMinInput.min = globalMinBox;
+        boxMinInput.max = globalMaxBox;
+        boxMinInput.value = globalMinBox;
+        boxMinInput.step = 1;
+
+        boxMaxInput.min = globalMinBox;
+        boxMaxInput.max = globalMaxBox;
+        boxMaxInput.value = globalMaxBox;
+        boxMaxInput.step = 1;
+
+        yearMinInput.min = globalMinYear;
+        yearMinInput.max = globalMaxYear;
+        yearMinInput.value = globalMinYear;
+        yearMinInput.step = 1;
+
+        yearMaxInput.min = globalMinYear;
+        yearMaxInput.max = globalMaxYear;
+        yearMaxInput.value = globalMaxYear;
+        yearMaxInput.step = 1;
+
+        const projection = d3.geoNaturalEarth1()
+          .fitExtent([[30, 70], [width - 30, height - 30]], worldGeo);
+
+        const path = d3.geoPath(projection);
+
+        mapLayer.selectAll("path.country")
+          .data(worldGeo.features)
+          .join("path")
+          .attr("class", "country")
+          .attr("d", path);
+
+        const geoByName = new Map();
+        worldGeo.features.forEach(feature => {
+          const name = feature.properties.name;
+          if (name) geoByName.set(name, feature);
+        });
+
+        const filmsByCountry = d3.group(
+  filmObjects,
+  d => normalizeCountryName(d.primaryCountry)
+);
+
+const positionedFilms = [];
+const MAP_PADDING = 8;
+
+for (const [countryName, films] of filmsByCountry.entries()) {
+  const feature = geoByName.get(countryName);
+  if (!feature) continue;
+
+  const centroid = path.centroid(feature);
+  if (!centroid || Number.isNaN(centroid[0]) || Number.isNaN(centroid[1])) continue;
+
+  const bounds = path.bounds(feature);
+  const [x0, y0] = bounds[0];
+  const [x1, y1] = bounds[1];
+
+  const boxWidth = Math.max(20, x1 - x0);
+  const boxHeight = Math.max(20, y1 - y0);
+
+  const baseStep = Math.max(4, Math.min(boxWidth, boxHeight) / 18);
+  const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
+
+  films.forEach((film, i) => {
+    let px = centroid[0];
+    let py = centroid[1];
+    let placed = false;
+
+    // fast spiral search inside the country
+    for (let step = 0; step < 250; step++) {
+      const n = i + step;
+      const angle = n * GOLDEN_ANGLE;
+      const radius = baseStep * Math.sqrt(n);
+
+      px = centroid[0] + Math.cos(angle) * radius;
+      py = centroid[1] + Math.sin(angle) * radius;
+
+      if (
+        px < MAP_PADDING ||
+        px > width - MAP_PADDING ||
+        py < MAP_PADDING ||
+        py > height - MAP_PADDING
+      ) {
+        continue;
+      }
+
+      const lonLat = projection.invert([px, py]);
+      if (!lonLat) continue;
+
+      if (d3.geoContains(feature, lonLat)) {
+        placed = true;
+        break;
+      }
+    }
+
+    // fallback: random point inside the country bounds
+    if (!placed) {
+      for (let tries = 0; tries < 150; tries++) {
+        const rx = x0 + Math.random() * (x1 - x0);
+        const ry = y0 + Math.random() * (y1 - y0);
+
+        if (
+          rx < MAP_PADDING ||
+          rx > width - MAP_PADDING ||
+          ry < MAP_PADDING ||
+          ry > height - MAP_PADDING
+        ) {
+          continue;
+        }
+
+        const lonLat = projection.invert([rx, ry]);
+        if (!lonLat) continue;
+
+        if (d3.geoContains(feature, lonLat)) {
+          px = rx;
+          py = ry;
+          placed = true;
+          break;
+        }
+      }
+    }
+
+    // last fallback: centroid
+    if (!placed) {
+      px = Math.min(width - MAP_PADDING, Math.max(MAP_PADDING, centroid[0]));
+      py = Math.min(height - MAP_PADDING, Math.max(MAP_PADDING, centroid[1]));
+    }
+
+    positionedFilms.push({
+      ...film,
+      x: px,
+      y: py
+    });
+  });
+}
+
+        renderLegendMarkers(allBoxValues);
+
+        let currentZoomK = 1;
+
+        function getScaledDotRadius() {
+          return Math.max(1.8, 6 / Math.sqrt(currentZoomK));
+        }
+
+        function updateRangeLabels() {
+          yearMinLabel.textContent = yearMinInput.value;
+          yearMaxLabel.textContent = yearMaxInput.value;
+
+          boxMinLabel.textContent = formatMoney(boxMinInput.value);
+          boxMaxLabel.textContent = formatMoney(boxMaxInput.value);
+
+          updateDualFill(yearMinInput, yearMaxInput, yearFill);
+          updateDualFill(boxMinInput, boxMaxInput, boxFill);
+        }
+
+        function getFilteredFilms() {
+          const yearMin = Number(yearMinInput.value);
+          const yearMax = Number(yearMaxInput.value);
+          const boxMin = Number(boxMinInput.value);
+          const boxMax = Number(boxMaxInput.value);
+
+          return positionedFilms.filter(film => {
+            const matchesYear =
+              film.release_year_num >= yearMin &&
+              film.release_year_num <= yearMax;
+
+            const matchesBoxOffice =
+              film.box_office_num >= boxMin &&
+              film.box_office_num <= boxMax;
+
+            return matchesYear && matchesBoxOffice;
+          });
+        }
+
+        function renderDots(filteredFilms) {
+          const dots = dotsLayer.selectAll("circle.dot")
+            .data(filteredFilms, d => d.id);
+
+          dots.exit().remove();
+
+          const dotsEnter = dots.enter()
+            .append("circle")
+            .attr("class", "dot");
+
+          dotsEnter.merge(dots)
+            .attr("cx", d => d.x)
+            .attr("cy", d => d.y)
+            .attr("r", getScaledDotRadius())
+            .attr("stroke-width", Math.max(0.5, 1.3 / Math.sqrt(currentZoomK)))
+            .attr("fill", d => dotColor(d.box_office_num, globalMinBox, globalMaxBox))
+            .on("mouseenter", function(event, d) {
+              tooltip.innerHTML = `
+                <div class="film-title">${d.title}</div>
+                <div class="row"><span class="label">Directors:</span> ${d.directorsList.join(", ") || "-"}</div>
+                <div class="row"><span class="label">Country:</span> ${d.countriesList.join(", ") || "-"}</div>
+                <div class="row"><span class="label">Release year:</span> ${d.release_year ?? "-"}</div>
+                <div class="row"><span class="label">Box office:</span> ${formatMoney(d.box_office_num)}</div>
+              `;
+
+              tooltip.style.display = "block";
+
+              const rect = main.getBoundingClientRect();
+              const localX = event.clientX - rect.left;
+              const localY = event.clientY - rect.top;
+              positionTooltipInside(rect, tooltip, localX, localY);
+            })
+            .on("mousemove", function(event) {
+              const rect = main.getBoundingClientRect();
+              const localX = event.clientX - rect.left;
+              const localY = event.clientY - rect.top;
+              positionTooltipInside(rect, tooltip, localX, localY);
+            })
+            .on("mouseleave", function() {
+              tooltip.style.display = "none";
+            });
+        }
+
+        function updateView() {
+          updateRangeLabels();
+          const filteredFilms = getFilteredFilms();
+          renderDots(filteredFilms);
+          visibleCount.textContent = `${filteredFilms.length} film(s) visible`;
+        }
+
+        yearMinInput.addEventListener("input", () => {
+          if (Number(yearMinInput.value) > Number(yearMaxInput.value)) {
+            yearMinInput.value = yearMaxInput.value;
+          }
+          updateView();
+        });
+
+        yearMaxInput.addEventListener("input", () => {
+          if (Number(yearMaxInput.value) < Number(yearMinInput.value)) {
+            yearMaxInput.value = yearMinInput.value;
+          }
+          updateView();
+        });
+
+        boxMinInput.addEventListener("input", () => {
+          if (Number(boxMinInput.value) > Number(boxMaxInput.value)) {
+            boxMinInput.value = boxMaxInput.value;
+          }
+          updateView();
+        });
+
+        boxMaxInput.addEventListener("input", () => {
+          if (Number(boxMaxInput.value) < Number(boxMinInput.value)) {
+            boxMaxInput.value = boxMinInput.value;
+          }
+          updateView();
+        });
+
+        resetButton.addEventListener("click", () => {
+          yearMinInput.value = globalMinYear;
+          yearMaxInput.value = globalMaxYear;
+          boxMinInput.value = globalMinBox;
+          boxMaxInput.value = globalMaxBox;
+          updateView();
+        });
+
+        svg.on("click", function(event) {
+          if (event.target.tagName !== "circle") {
+            tooltip.style.display = "none";
+          }
+        });
+
+        const zoom = d3.zoom()
+          .scaleExtent([1, 8])
+          .translateExtent([[0, 0], [width, height]])
+          .on("zoom", (event) => {
+            currentZoomK = event.transform.k;
+            g.attr("transform", event.transform);
+            dotsLayer.selectAll("circle.dot")
+              .attr("r", getScaledDotRadius())
+              .attr("stroke-width", Math.max(0.5, 1.3 / Math.sqrt(currentZoomK)));
+            tooltip.style.display = "none";
+          });
+
+        svg.call(zoom);
+
+        updateView();
+      } catch (error) {
+        console.error("Initialization error:", error);
+        alert("The visualization could not load. Open the browser console to see the exact error.");
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

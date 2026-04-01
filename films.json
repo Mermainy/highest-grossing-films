@@ -1,0 +1,2946 @@
+[
+  {
+    "id":1,
+    "title":"Avatar",
+    "release_year":2009,
+    "directors":"{\"James Cameron\"}",
+    "box_office":2924000000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":2,
+    "title":"Avengers: Endgame",
+    "release_year":2019,
+    "directors":"{\"Anthony Russo\",\"Joe Russo\"}",
+    "box_office":2799000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":3,
+    "title":"Avatar: The Way of Water",
+    "release_year":2022,
+    "directors":"{\"James Cameron\"}",
+    "box_office":2334000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":4,
+    "title":"Titanic",
+    "release_year":1997,
+    "directors":"{\"James Cameron\"}",
+    "box_office":2264000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":5,
+    "title":"Ne Zha 2",
+    "release_year":2025,
+    "directors":"{Jiaozi}",
+    "box_office":2216000000000.0,
+    "countries":"{China}"
+  },
+  {
+    "id":6,
+    "title":"Star Wars: The Force Awakens",
+    "release_year":2015,
+    "directors":"{\"J. J. Abrams\"}",
+    "box_office":2071000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":7,
+    "title":"Avengers: Infinity War",
+    "release_year":2018,
+    "directors":"{\"Anthony Russo\",\"Joe Russo\"}",
+    "box_office":2052000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":8,
+    "title":"Spider-Man: No Way Home",
+    "release_year":2021,
+    "directors":"{\"Jon Watts\"}",
+    "box_office":1921000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":9,
+    "title":"Zootopia 2†",
+    "release_year":2025,
+    "directors":"{\"Jared Bush\",\"Byron Howard\"}",
+    "box_office":1868000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":10,
+    "title":"Inside Out 2",
+    "release_year":2024,
+    "directors":"{\"Kelsey Mann\"}",
+    "box_office":1699000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":11,
+    "title":"Jurassic World",
+    "release_year":2015,
+    "directors":"{\"Colin Trevorrow\"}",
+    "box_office":1671000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":12,
+    "title":"The Lion King",
+    "release_year":2019,
+    "directors":"{\"Jon Favreau\"}",
+    "box_office":1657000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":13,
+    "title":"The Avengers",
+    "release_year":2012,
+    "directors":"{\"Joss Whedon\"}",
+    "box_office":1521000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":14,
+    "title":"Furious 7",
+    "release_year":2015,
+    "directors":"{\"James Wan\"}",
+    "box_office":1515000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":15,
+    "title":"Top Gun: Maverick",
+    "release_year":2022,
+    "directors":"{\"Joseph Kosinski\"}",
+    "box_office":1496000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":16,
+    "title":"Avatar: Fire and Ash†",
+    "release_year":2025,
+    "directors":"{\"James Cameron\"}",
+    "box_office":1488000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":391,
+    "title":"Fire and Ash(2025)†",
+    "release_year":2025,
+    "directors":"{\"James Cameron\"}",
+    "box_office":1488000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":17,
+    "title":"Frozen 2",
+    "release_year":2019,
+    "directors":"{\"Chris Buck\",\"Jennifer Lee\"}",
+    "box_office":1453000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":18,
+    "title":"Barbie",
+    "release_year":2023,
+    "directors":"{\"Greta Gerwig\"}",
+    "box_office":1448000000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":210,
+    "title":"Barbie",
+    "release_year":2023,
+    "directors":"{\"Greta Gerwig\"}",
+    "box_office":1448000000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":19,
+    "title":"Avengers: Age of Ultron",
+    "release_year":2015,
+    "directors":"{\"Joss Whedon\"}",
+    "box_office":1405000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":238,
+    "title":"Avengers: Age of Ultron(2015)",
+    "release_year":2015,
+    "directors":"{\"Joss Whedon\"}",
+    "box_office":1405000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":330,
+    "title":"Age of Ultron(2015)",
+    "release_year":2015,
+    "directors":"{\"Joss Whedon\"}",
+    "box_office":1405000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":20,
+    "title":"The Super Mario Bros. Movie",
+    "release_year":2023,
+    "directors":"{\"Aaron Horvath\",\"Michael Jelenic\"}",
+    "box_office":1361000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":22,
+    "title":"Harry Potter and the Deathly Hallows – Part 2",
+    "release_year":2011,
+    "directors":"{\"David Yates\"}",
+    "box_office":1342000000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":291,
+    "title":"Deathly Hallows – Part 2(2011)",
+    "release_year":2011,
+    "directors":"{\"David Yates\"}",
+    "box_office":1342000000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":23,
+    "title":"Deadpool & Wolverine",
+    "release_year":2024,
+    "directors":"{\"Shawn Levy\"}",
+    "box_office":1338000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":257,
+    "title":"Deadpool & Wolverine(2024)",
+    "release_year":2024,
+    "directors":"{\"Shawn Levy\"}",
+    "box_office":1338000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":24,
+    "title":"Star Wars: The Last Jedi",
+    "release_year":2017,
+    "directors":"{\"Rian Johnson\"}",
+    "box_office":1334000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":25,
+    "title":"Jurassic World: Fallen Kingdom",
+    "release_year":2018,
+    "directors":"{\"J. A. Bayona\"}",
+    "box_office":1310000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":26,
+    "title":"Frozen",
+    "release_year":2013,
+    "directors":"{\"Chris Buck\",\"Jennifer Lee\"}",
+    "box_office":1280000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":27,
+    "title":"Beauty and the Beast",
+    "release_year":2017,
+    "directors":"{\"Bill Condon\"}",
+    "box_office":1266000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":28,
+    "title":"Incredibles 2",
+    "release_year":2018,
+    "directors":"{\"Brad Bird\"}",
+    "box_office":1243000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":29,
+    "title":"The Fate of the Furious",
+    "release_year":2017,
+    "directors":"{\"F. Gary Gray\"}",
+    "box_office":1236000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":30,
+    "title":"Iron Man 3",
+    "release_year":2013,
+    "directors":"{\"Shane Black\"}",
+    "box_office":1215000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":31,
+    "title":"Minions",
+    "release_year":2015,
+    "directors":"{\"Pierre Coffin\",\"Kyle Balda\"}",
+    "box_office":1159000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":32,
+    "title":"Captain America: Civil War",
+    "release_year":2016,
+    "directors":"{\"Anthony Russo\",\"Joe Russo\"}",
+    "box_office":1155000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":33,
+    "title":"Aquaman",
+    "release_year":2018,
+    "directors":"{\"James Wan\"}",
+    "box_office":1152000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":34,
+    "title":"The Lord of the Rings: The Return of the King",
+    "release_year":2003,
+    "directors":"{\"Peter Jackson\"}",
+    "box_office":1148000000000.0,
+    "countries":"{\"New Zealand\",Germany,\"United States\"}"
+  },
+  {
+    "id":35,
+    "title":"Spider-Man: Far From Home",
+    "release_year":2019,
+    "directors":"{\"Jon Watts\"}",
+    "box_office":1133000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":36,
+    "title":"Captain Marvel",
+    "release_year":2019,
+    "directors":"{\"Anna Boden\",\"Ryan Fleck\"}",
+    "box_office":1131000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":37,
+    "title":"Transformers: Dark of the Moon",
+    "release_year":2011,
+    "directors":"{\"Michael Bay\"}",
+    "box_office":1124000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":40,
+    "title":"The Dark Knight Rises",
+    "release_year":2012,
+    "directors":"{\"Christopher Nolan\"}",
+    "box_office":1115000000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":38,
+    "title":"Skyfall",
+    "release_year":2012,
+    "directors":"{\"Sam Mendes\"}",
+    "box_office":1109000000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":39,
+    "title":"Transformers: Age of Extinction",
+    "release_year":2014,
+    "directors":"{\"Michael Bay\"}",
+    "box_office":1105000000000.0,
+    "countries":"{\"United States\",China}"
+  },
+  {
+    "id":41,
+    "title":"Joker",
+    "release_year":2019,
+    "directors":"{\"Todd Phillips\"}",
+    "box_office":1079000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":42,
+    "title":"Star Wars: The Rise of Skywalker",
+    "release_year":2019,
+    "directors":"{\"J. J. Abrams\"}",
+    "box_office":1077000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":43,
+    "title":"Toy Story 4",
+    "release_year":2019,
+    "directors":"{\"Josh Cooley\"}",
+    "box_office":1074000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":44,
+    "title":"Toy Story 3",
+    "release_year":2010,
+    "directors":"{\"Lee Unkrich\"}",
+    "box_office":1067000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":45,
+    "title":"Pirates of the Caribbean: Dead Man's Chest",
+    "release_year":2006,
+    "directors":"{\"Gore Verbinski\"}",
+    "box_office":1066000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":420,
+    "title":"Dead Man's Chest(2006)",
+    "release_year":2006,
+    "directors":"{\"Gore Verbinski\"}",
+    "box_office":1066000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":46,
+    "title":"Moana 2",
+    "release_year":2024,
+    "directors":"{\"David Derrick Jr.\",\"Jason Hand\",\"Dana Ledoux Miller\"}",
+    "box_office":1059000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":47,
+    "title":"Rogue One: A Star Wars Story",
+    "release_year":2016,
+    "directors":"{\"Gareth Edwards\"}",
+    "box_office":1059000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":178,
+    "title":"Jurassic Park",
+    "release_year":1993,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":1058000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":48,
+    "title":"Aladdin",
+    "release_year":2019,
+    "directors":"{\"Guy Ritchie\"}",
+    "box_office":1054000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":49,
+    "title":"Star Wars: Episode I – The Phantom Menace",
+    "release_year":1999,
+    "directors":"{\"George Lucas\"}",
+    "box_office":1047000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":283,
+    "title":"I – The Phantom Menace(1999)",
+    "release_year":1999,
+    "directors":"{\"George Lucas\"}",
+    "box_office":1047000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":50,
+    "title":"Pirates of the Caribbean: On Stranger Tides",
+    "release_year":2011,
+    "directors":"{\"Rob Marshall\"}",
+    "box_office":1046000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":421,
+    "title":"On Stranger Tides(2011)",
+    "release_year":2011,
+    "directors":"{\"Rob Marshall\"}",
+    "box_office":1046000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":398,
+    "title":"Despicable Me 3(2017)",
+    "release_year":2017,
+    "directors":"{\"Pierre Coffin\",\"Kyle Balda\"}",
+    "box_office":1035000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":187,
+    "title":"Harry Potter and the Philosopher's Stone",
+    "release_year":2001,
+    "directors":"{\"Chris Columbus\"}",
+    "box_office":1026000000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":395,
+    "title":"An Unexpected Journey(2012)",
+    "release_year":2012,
+    "directors":"{\"Peter Jackson\"}",
+    "box_office":1017000000000.0,
+    "countries":"{\"New Zealand\",\"United States\"}"
+  },
+  {
+    "id":195,
+    "title":"The Dark Knight",
+    "release_year":2008,
+    "directors":"{\"Christopher Nolan\"}",
+    "box_office":1009000000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":84,
+    "title":"Cavalcade",
+    "release_year":1933,
+    "directors":"{\"Frank Lloyd\"}",
+    "box_office":1004000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":384,
+    "title":"Dominion(2022)",
+    "release_year":2022,
+    "directors":"{\"Colin Trevorrow\"}",
+    "box_office":1004000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":21,
+    "title":"Black Panther",
+    "release_year":2018,
+    "directors":"{\"Ryan Coogler\"}",
+    "box_office":1000000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":179,
+    "title":"The Lion King",
+    "release_year":1994,
+    "directors":"{\"Roger Allers\",\"Rob Minkoff\"}",
+    "box_office":979000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":399,
+    "title":"Despicable Me 4(2024)",
+    "release_year":2024,
+    "directors":"{\"Chris Renaud\"}",
+    "box_office":972000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":194,
+    "title":"Pirates of the Caribbean: At World's End",
+    "release_year":2007,
+    "directors":"{\"Gore Verbinski\"}",
+    "box_office":963000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":422,
+    "title":"At World's End(2007)",
+    "release_year":2007,
+    "directors":"{\"Gore Verbinski\"}",
+    "box_office":963000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":397,
+    "title":"The Battle of the Five Armies(2014)",
+    "release_year":2014,
+    "directors":"{\"Peter Jackson\"}",
+    "box_office":962000000.0,
+    "countries":"{\"New Zealand\",\"United States\"}"
+  },
+  {
+    "id":293,
+    "title":"Deathly Hallows – Part 1(2010)",
+    "release_year":2010,
+    "directors":"{\"David Yates\"}",
+    "box_office":960000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":396,
+    "title":"The Desolation of Smaug(2013)",
+    "release_year":2013,
+    "directors":"{\"Peter Jackson\"}",
+    "box_office":959000000.0,
+    "countries":"{\"New Zealand\",\"United States\"}"
+  },
+  {
+    "id":251,
+    "title":"Doctor Strange in the Multiverse of Madness(2022)",
+    "release_year":2022,
+    "directors":"{\"Sam Raimi\"}",
+    "box_office":955000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":188,
+    "title":"The Lord of the Rings: The Two Towers",
+    "release_year":2002,
+    "directors":"{\"Peter Jackson\"}",
+    "box_office":944000000.0,
+    "countries":"{\"New Zealand\",\"United States\"}"
+  },
+  {
+    "id":294,
+    "title":"Order of the Phoenix(2007)",
+    "release_year":2007,
+    "directors":"{\"David Yates\"}",
+    "box_office":942000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":295,
+    "title":"Half-Blood Prince(2009)",
+    "release_year":2009,
+    "directors":"{\"David Yates\"}",
+    "box_office":941000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":403,
+    "title":"The Rise of Gru(2022)",
+    "release_year":2022,
+    "directors":"{\"Kyle Balda\"}",
+    "box_office":940000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":190,
+    "title":"Shrek 2",
+    "release_year":2004,
+    "directors":"{\"Andrew Adamson\",\"Kelly Asbury\",\"Conrad Vernon\"}",
+    "box_office":933000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":192,
+    "title":"Star Wars: Episode III – Revenge of the Sith",
+    "release_year":2005,
+    "directors":"{\"George Lucas\"}",
+    "box_office":905000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":284,
+    "title":"III – Revenge of the Sith(2005)",
+    "release_year":2005,
+    "directors":"{\"George Lucas\"}",
+    "box_office":905000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":191,
+    "title":"Harry Potter and the Goblet of Fire",
+    "release_year":2005,
+    "directors":"{\"Mike Newell\"}",
+    "box_office":897000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":394,
+    "title":"The Fellowship of the Ring(2001)",
+    "release_year":2001,
+    "directors":"{\"Peter Jackson\"}",
+    "box_office":897000000.0,
+    "countries":"{\"New Zealand\",\"United States\"}"
+  },
+  {
+    "id":267,
+    "title":"Spider-Man 3(2007)",
+    "release_year":2007,
+    "directors":"{\"Sam Raimi\"}",
+    "box_office":895000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":297,
+    "title":"Chamber of Secrets(2002)",
+    "release_year":2002,
+    "directors":"{\"Chris Columbus\"}",
+    "box_office":882000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":233,
+    "title":"Spider-Man: Homecoming(2017)",
+    "release_year":2017,
+    "directors":"{\"Jon Watts\"}",
+    "box_office":880000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":303,
+    "title":"Spectre(2015)",
+    "release_year":2015,
+    "directors":"{\"Sam Mendes\"}",
+    "box_office":880000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":355,
+    "title":"Batman v Superman: Dawn of Justice(2016)",
+    "release_year":2016,
+    "directors":"{\"Zack Snyder\"}",
+    "box_office":874000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":234,
+    "title":"Guardians of the Galaxy Vol. 2(2017)",
+    "release_year":2017,
+    "directors":"{\"James Gunn\"}",
+    "box_office":869000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":385,
+    "title":"Rebirth(2025)",
+    "release_year":2025,
+    "directors":"{\"Gareth Edwards\"}",
+    "box_office":869000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":431,
+    "title":"Breaking Dawn – Part 2(2012)",
+    "release_year":2012,
+    "directors":"{\"Bill Condon\"}",
+    "box_office":868000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":252,
+    "title":"Black Panther: Wakanda Forever(2022)",
+    "release_year":2022,
+    "directors":"{\"Ryan Coogler\"}",
+    "box_office":859000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":270,
+    "title":"Venom(2018)",
+    "release_year":2018,
+    "directors":"{\"Ruben Fleischer\"}",
+    "box_office":856000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":235,
+    "title":"Thor: Ragnarok(2017)",
+    "release_year":2017,
+    "directors":"{\"Taika Waititi\"}",
+    "box_office":855000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":258,
+    "title":"Guardians of the Galaxy Vol. 3(2023)",
+    "release_year":2023,
+    "directors":"{\"James Gunn\"}",
+    "box_office":845000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":406,
+    "title":"Revenge of the Fallen(2009)",
+    "release_year":2009,
+    "directors":"{\"Michael Bay\"}",
+    "box_office":836000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":268,
+    "title":"Spider-Man(2002)",
+    "release_year":2002,
+    "directors":"{\"Sam Raimi\"}",
+    "box_office":826000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":356,
+    "title":"Wonder Woman(2017)",
+    "release_year":2017,
+    "directors":"{\"Patty Jenkins\"}",
+    "box_office":824000000.0,
+    "countries":"{\"United States\",China,\"Hong Kong\"}"
+  },
+  {
+    "id":182,
+    "title":"Independence Day",
+    "release_year":1996,
+    "directors":"{\"Roland Emmerich\"}",
+    "box_office":817000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":299,
+    "title":"Fantastic Beasts and Where to Find Them(2016)",
+    "release_year":2016,
+    "directors":"{\"David Yates\"}",
+    "box_office":814000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":298,
+    "title":"Prisoner of Azkaban(2004)",
+    "release_year":2004,
+    "directors":"{\"Alfonso Cuarón\"}",
+    "box_office":810000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":426,
+    "title":"Shrek the Third(2007)",
+    "release_year":2007,
+    "directors":"{\"Chris Miller\"}",
+    "box_office":808000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":57,
+    "title":"E.T. the Extra-Terrestrial",
+    "release_year":1982,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":797000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":167,
+    "title":"E.T. the Extra-Terrestrial",
+    "release_year":1982,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":797000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":221,
+    "title":"E.T. the Extra-Terrestrial",
+    "release_year":1982,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":797000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":269,
+    "title":"Spider-Man 2(2004)",
+    "release_year":2004,
+    "directors":"{\"Sam Raimi\"}",
+    "box_office":795000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":423,
+    "title":"Dead Men Tell No Tales(2017)",
+    "release_year":2017,
+    "directors":"{\"Joachim Rønning\",\"Espen Sandberg\"}",
+    "box_office":795000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":412,
+    "title":"Fallout(2018)",
+    "release_year":2018,
+    "directors":"{\"Christopher McQuarrie\"}",
+    "box_office":791000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":346,
+    "title":"Fast & Furious 6(2013)",
+    "release_year":2013,
+    "directors":"{\"Justin Lin\"}",
+    "box_office":788000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":339,
+    "title":"Deadpool 2(2018)",
+    "release_year":2018,
+    "directors":"{\"David Leitch\"}",
+    "box_office":786000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":340,
+    "title":"Deadpool(2016)",
+    "release_year":2016,
+    "directors":"{\"Tim Miller\"}",
+    "box_office":782000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":54,
+    "title":"Star Wars",
+    "release_year":1977,
+    "directors":"{\"George Lucas\"}",
+    "box_office":775000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":161,
+    "title":"Star Wars",
+    "release_year":1977,
+    "directors":"{\"George Lucas\"}",
+    "box_office":775000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":220,
+    "title":"Star Wars",
+    "release_year":1977,
+    "directors":"{\"George Lucas\"}",
+    "box_office":775000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":286,
+    "title":"IV – A New Hope(1977)",
+    "release_year":1977,
+    "directors":"{\"George Lucas\"}",
+    "box_office":775000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":304,
+    "title":"No Time to Die(2021)",
+    "release_year":2021,
+    "directors":"{\"Cary Joji Fukunaga\"}",
+    "box_office":774000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":240,
+    "title":"Guardians of the Galaxy(2014)",
+    "release_year":2014,
+    "directors":"{\"James Gunn\"}",
+    "box_office":773000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":253,
+    "title":"Thor: Love and Thunder(2022)",
+    "release_year":2022,
+    "directors":"{\"Taika Waititi\"}",
+    "box_office":760000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":434,
+    "title":"Eclipse(2010)",
+    "release_year":2010,
+    "directors":"{\"David Slade\"}",
+    "box_office":760000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":276,
+    "title":"The Amazing Spider-Man(2012)",
+    "release_year":2012,
+    "directors":"{\"Marc Webb\"}",
+    "box_office":758000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":427,
+    "title":"Shrek Forever After(2010)",
+    "release_year":2010,
+    "directors":"{\"Mike Mitchell\"}",
+    "box_office":756000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":357,
+    "title":"Suicide Squad(2016)",
+    "release_year":2016,
+    "directors":"{\"David Ayer\"}",
+    "box_office":749000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":331,
+    "title":"Days of Future Past(2014)",
+    "release_year":2014,
+    "directors":"{\"Bryan Singer\"}",
+    "box_office":746000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":432,
+    "title":"Breaking Dawn – Part 1(2011)",
+    "release_year":2011,
+    "directors":"{\"Bill Condon\"}",
+    "box_office":732000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":347,
+    "title":"F9(2021)",
+    "release_year":2021,
+    "directors":"{\"Justin Lin\"}",
+    "box_office":726000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":437,
+    "title":"Mufasa(2024)",
+    "release_year":2024,
+    "directors":"{\"Barry Jenkins\"}",
+    "box_office":723000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":277,
+    "title":"The Amazing Spider-Man 2(2014)",
+    "release_year":2014,
+    "directors":"{\"Marc Webb\"}",
+    "box_office":716000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":241,
+    "title":"Captain America: The Winter Soldier(2014)",
+    "release_year":2014,
+    "directors":"{\"Anthony Russo\",\"Joe Russo\"}",
+    "box_office":714000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":348,
+    "title":"Fast X(2023)",
+    "release_year":2023,
+    "directors":"{\"Louis Leterrier\"}",
+    "box_office":714000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":433,
+    "title":"New Moon(2009)",
+    "release_year":2009,
+    "directors":"{\"Chris Weitz\"}",
+    "box_office":712000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":414,
+    "title":"Rogue Nation(2015)",
+    "release_year":2015,
+    "directors":"{\"Christopher McQuarrie\"}",
+    "box_office":710000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":407,
+    "title":"Transformers(2007)",
+    "release_year":2007,
+    "directors":"{\"Michael Bay\"}",
+    "box_office":709000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":413,
+    "title":"Ghost Protocol(2011)",
+    "release_year":2011,
+    "directors":"{\"Brad Bird\"}",
+    "box_office":694000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":278,
+    "title":"Across the Spider-Verse(2023)",
+    "release_year":2023,
+    "directors":"{\"Joaquim Dos Santos\",\"Kemp Powers\",\"Justin K. Thompson\"}",
+    "box_office":690000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":236,
+    "title":"Doctor Strange(2016)",
+    "release_year":2016,
+    "directors":"{\"Scott Derrickson\"}",
+    "box_office":677000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":358,
+    "title":"Man of Steel(2013)",
+    "release_year":2013,
+    "directors":"{\"Zack Snyder\"}",
+    "box_office":670000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":359,
+    "title":"Justice League(2017)",
+    "release_year":2017,
+    "directors":"{\"Zack Snyder\"}",
+    "box_office":661000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":300,
+    "title":"The Crimes of Grindelwald(2018)",
+    "release_year":2018,
+    "directors":"{\"David Yates\"}",
+    "box_office":654000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":424,
+    "title":"The Curse of the Black Pearl(2003)",
+    "release_year":2003,
+    "directors":"{\"Gore Verbinski\"}",
+    "box_office":654000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":285,
+    "title":"II – Attack of the Clones(2002)",
+    "release_year":2002,
+    "directors":"{\"George Lucas\"}",
+    "box_office":653000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":242,
+    "title":"Thor: The Dark World(2013)",
+    "release_year":2013,
+    "directors":"{\"Alan Taylor\"}",
+    "box_office":644000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":349,
+    "title":"Fast Five(2011)",
+    "release_year":2011,
+    "directors":"{\"Justin Lin\"}",
+    "box_office":626000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":245,
+    "title":"Iron Man 2(2010)",
+    "release_year":2010,
+    "directors":"{\"Jon Favreau\"}",
+    "box_office":623000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":237,
+    "title":"Ant-Man and the Wasp(2018)",
+    "release_year":2018,
+    "directors":"{\"Peyton Reed\"}",
+    "box_office":622000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":341,
+    "title":"Logan(2017)",
+    "release_year":2017,
+    "directors":"{\"James Mangold\"}",
+    "box_office":619000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":387,
+    "title":"The Lost World(1997)",
+    "release_year":1997,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":618000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":213,
+    "title":"Pegasus 3†",
+    "release_year":2026,
+    "directors":"{\"Han Han\"}",
+    "box_office":617000000.0,
+    "countries":"{China}"
+  },
+  {
+    "id":305,
+    "title":"Casino Royale(2006)",
+    "release_year":2006,
+    "directors":"{\"Martin Campbell\"}",
+    "box_office":616000000.0,
+    "countries":"{\"United Kingdom\",\"United States\",\"Czech Republic\",Germany}"
+  },
+  {
+    "id":408,
+    "title":"The Last Knight(2017)",
+    "release_year":2017,
+    "directors":"{\"Michael Bay\"}",
+    "box_office":605000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":415,
+    "title":"The Final Reckoning(2025)",
+    "release_year":2025,
+    "directors":"{\"Christopher McQuarrie\"}",
+    "box_office":598000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":306,
+    "title":"Quantum of Solace(2008)",
+    "release_year":2008,
+    "directors":"{\"Marc Forster\"}",
+    "box_office":589000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":246,
+    "title":"Iron Man(2008)",
+    "release_year":2008,
+    "directors":"{\"Jon Favreau\"}",
+    "box_office":585000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":416,
+    "title":"Dead Reckoning(2023)",
+    "release_year":2023,
+    "directors":"{\"Christopher McQuarrie\"}",
+    "box_office":571000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":429,
+    "title":"Puss in Boots(2011)",
+    "release_year":2011,
+    "directors":"{\"Chris Miller\"}",
+    "box_office":555000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":184,
+    "title":"Armageddon",
+    "release_year":1998,
+    "directors":"{\"Michael Bay\"}",
+    "box_office":553000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":165,
+    "title":"The Empire Strikes Back",
+    "release_year":1980,
+    "directors":"{\"Irvin Kershner\"}",
+    "box_office":549000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":287,
+    "title":"V – The Empire Strikes Back(1980)",
+    "release_year":1980,
+    "directors":"{\"Irvin Kershner\"}",
+    "box_office":549000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":186,
+    "title":"Mission: Impossible 2",
+    "release_year":2000,
+    "directors":"{\"John Woo\"}",
+    "box_office":546000000.0,
+    "countries":"{\"United States\",Germany}"
+  },
+  {
+    "id":417,
+    "title":"Mission: Impossible 2(2000)",
+    "release_year":2000,
+    "directors":"{\"John Woo\"}",
+    "box_office":546000000.0,
+    "countries":"{\"United States\",Germany}"
+  },
+  {
+    "id":332,
+    "title":"Apocalypse(2016)",
+    "release_year":2016,
+    "directors":"{\"Bryan Singer\"}",
+    "box_office":543000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":401,
+    "title":"Despicable Me(2010)",
+    "release_year":2010,
+    "directors":"{\"Chris Renaud\",\"Pierre Coffin\"}",
+    "box_office":543000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":263,
+    "title":"The Fantastic Four: First Steps(2025)",
+    "release_year":2025,
+    "directors":"{\"Matt Shakman\"}",
+    "box_office":521000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":176,
+    "title":"Terminator 2: Judgment Day",
+    "release_year":1991,
+    "directors":"{\"James Cameron\"}",
+    "box_office":519000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":243,
+    "title":"Ant-Man(2015)",
+    "release_year":2015,
+    "directors":"{\"Peyton Reed\"}",
+    "box_office":519000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":207,
+    "title":"Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train",
+    "release_year":2020,
+    "directors":"{\"Haruo Sotozaki\"}",
+    "box_office":512000000.0,
+    "countries":"{Japan}"
+  },
+  {
+    "id":271,
+    "title":"Venom: Let There Be Carnage(2021)",
+    "release_year":2021,
+    "directors":"{\"Andy Serkis\"}",
+    "box_office":506000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":175,
+    "title":"Ghost",
+    "release_year":1990,
+    "directors":"{\"Jerry Zucker\"}",
+    "box_office":505000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":177,
+    "title":"Aladdin",
+    "release_year":1992,
+    "directors":"{\"John Musker\",\"Ron Clements\"}",
+    "box_office":504000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":60,
+    "title":"Jaws",
+    "release_year":1975,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":495000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":159,
+    "title":"Jaws",
+    "release_year":1975,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":495000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":219,
+    "title":"Jaws",
+    "release_year":1975,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":495000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":428,
+    "title":"Shrek(2001)",
+    "release_year":2001,
+    "directors":"{\"Andrew Adamson\",\"Vicky Jenson\"}",
+    "box_office":492000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":430,
+    "title":"The Last Wish(2022)",
+    "release_year":2022,
+    "directors":"{\"Joel Crawford\"}",
+    "box_office":484000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":168,
+    "title":"Return of the Jedi",
+    "release_year":1983,
+    "directors":"{\"Richard Marquand\"}",
+    "box_office":482000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":288,
+    "title":"VI – Return of the Jedi(1983)",
+    "release_year":1983,
+    "directors":"{\"Richard Marquand\"}",
+    "box_office":482000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":272,
+    "title":"Venom: The Last Dance(2024)",
+    "release_year":2024,
+    "directors":"{\"Kelly Marcel\"}",
+    "box_office":478000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":259,
+    "title":"Ant-Man and the Wasp: Quantumania(2023)",
+    "release_year":2023,
+    "directors":"{\"Peyton Reed\"}",
+    "box_office":476000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":174,
+    "title":"Indiana Jones and the Last Crusade",
+    "release_year":1989,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":474000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":409,
+    "title":"Bumblebee(2018)",
+    "release_year":2018,
+    "directors":"{\"Travis Knight\"}",
+    "box_office":468000000.0,
+    "countries":"{China,\"United States\"}"
+  },
+  {
+    "id":333,
+    "title":"The Last Stand(2006)",
+    "release_year":2006,
+    "directors":"{\"Brett Ratner\"}",
+    "box_office":460000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":418,
+    "title":"Mission: Impossible(1996)",
+    "release_year":1996,
+    "directors":"{\"Brian De Palma\"}",
+    "box_office":457000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":247,
+    "title":"Thor(2011)",
+    "release_year":2011,
+    "directors":"{\"Kenneth Branagh\"}",
+    "box_office":449000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":156,
+    "title":"The Exorcist",
+    "release_year":1973,
+    "directors":"{\"William Friedkin\"}",
+    "box_office":441000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":410,
+    "title":"Rise of the Beasts(2023)",
+    "release_year":2023,
+    "directors":"{\"Steven Caple Jr.\"}",
+    "box_office":441000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":360,
+    "title":"Aquaman and the Lost Kingdom(2023)",
+    "release_year":2023,
+    "directors":"{\"James Wan\"}",
+    "box_office":440000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":254,
+    "title":"Shang-Chi and the Legend of the Ten Rings(2021)",
+    "release_year":2021,
+    "directors":"{\"Destin Daniel Cretton\"}",
+    "box_office":432000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":307,
+    "title":"Die Another Day(2002)",
+    "release_year":2002,
+    "directors":"{\"Lee Tamahori\"}",
+    "box_office":432000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":90,
+    "title":"Snow White and the Seven Dwarfs",
+    "release_year":1937,
+    "directors":"{\"Supervising Director\",\"David Hand\",\"Sequence Directors\",\"Perce Pearce\",\"William Cottrell\",\"Larry Morey\",\"Wilfred Jackson\",\"Ben Sharpsteen\"}",
+    "box_office":418000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":260,
+    "title":"Captain America: Brave New World(2025)",
+    "release_year":2025,
+    "directors":"{\"Julius Onah\"}",
+    "box_office":415000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":342,
+    "title":"The Wolverine(2013)",
+    "release_year":2013,
+    "directors":"{\"James Mangold\"}",
+    "box_office":414000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":435,
+    "title":"Twilight(2008)",
+    "release_year":2008,
+    "directors":"{\"Catherine Hardwicke\"}",
+    "box_office":412000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":374,
+    "title":"Batman(1989)",
+    "release_year":1989,
+    "directors":"{\"Tim Burton\"}",
+    "box_office":411000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":301,
+    "title":"The Secrets of Dumbledore(2022)",
+    "release_year":2022,
+    "directors":"{\"David Yates\"}",
+    "box_office":407000000.0,
+    "countries":"{England,\"United States\"}"
+  },
+  {
+    "id":334,
+    "title":"X2(2003)",
+    "release_year":2003,
+    "directors":"{\"Bryan Singer\"}",
+    "box_office":407000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":255,
+    "title":"Eternals(2021)",
+    "release_year":2021,
+    "directors":"{\"Chloé Zhao\"}",
+    "box_office":402000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":180,
+    "title":"Toy Story",
+    "release_year":1995,
+    "directors":"{\"John Lasseter\"}",
+    "box_office":401000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":419,
+    "title":"Mission: Impossible III(2006)",
+    "release_year":2006,
+    "directors":"{\"J. J. Abrams\"}",
+    "box_office":398000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":162,
+    "title":"Grease",
+    "release_year":1978,
+    "directors":"{\"Randal Kleiser\"}",
+    "box_office":396000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":279,
+    "title":"Into the Spider-Verse(2018)",
+    "release_year":2018,
+    "directors":"{\"Bob Persichetti\",\"Peter Ramsey\",\"Rodney Rothman\"}",
+    "box_office":394000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":170,
+    "title":"Back to the Future",
+    "release_year":1985,
+    "directors":"{\"Robert Zemeckis\"}",
+    "box_office":393000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":290,
+    "title":"Solo(2018)",
+    "release_year":2018,
+    "directors":"{\"Ron Howard\"}",
+    "box_office":393000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":361,
+    "title":"Black Adam(2022)",
+    "release_year":2022,
+    "directors":"{\"Jaume Collet-Serra\"}",
+    "box_office":393000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":51,
+    "title":"Gone with the Wind",
+    "release_year":1939,
+    "directors":"{\"Victor Fleming\"}",
+    "box_office":390000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":92,
+    "title":"Gone with the Wind",
+    "release_year":1939,
+    "directors":"{\"Victor Fleming\"}",
+    "box_office":390000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":215,
+    "title":"Gone with the Wind",
+    "release_year":1939,
+    "directors":"{\"Victor Fleming\"}",
+    "box_office":390000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":217,
+    "title":"Gone with the Wind",
+    "release_year":1939,
+    "directors":"{\"Victor Fleming\"}",
+    "box_office":390000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":166,
+    "title":"Raiders of the Lost Ark",
+    "release_year":1981,
+    "directors":"{\"Steven Spielberg\"}",
+    "box_office":389000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":261,
+    "title":"Thunderbolts*(2025)",
+    "release_year":2025,
+    "directors":"{\"Jake Schreier\"}",
+    "box_office":382000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":256,
+    "title":"Black Widow(2021)",
+    "release_year":2021,
+    "directors":"{\"Cate Shortland\"}",
+    "box_office":379000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":146,
+    "title":"The Jungle Book",
+    "release_year":1967,
+    "directors":"{\"Wolfgang Reitherman\"}",
+    "box_office":378000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":371,
+    "title":"Batman Begins(2005)",
+    "release_year":2005,
+    "directors":"{\"Christopher Nolan\"}",
+    "box_office":375000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":343,
+    "title":"Origins: Wolverine(2009)",
+    "release_year":2009,
+    "directors":"{\"Gavin Hood\"}",
+    "box_office":373000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":169,
+    "title":"Ghostbusters",
+    "release_year":1984,
+    "directors":"{\"Ivan Reitman\"}",
+    "box_office":370000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":248,
+    "title":"Captain America: The First Avenger(2011)",
+    "release_year":2011,
+    "directors":"{\"Joe Johnston\"}",
+    "box_office":370000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":388,
+    "title":"Jurassic Park III(2001)",
+    "release_year":2001,
+    "directors":"{\"Joe Johnston\"}",
+    "box_office":368000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":362,
+    "title":"Shazam!(2019)",
+    "release_year":2019,
+    "directors":"{\"David F. Sandberg\"}",
+    "box_office":367000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":181,
+    "title":"Die Hard with a Vengeance",
+    "release_year":1995,
+    "directors":"{\"John McTiernan\"}",
+    "box_office":366000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":308,
+    "title":"The World Is Not Enough(1999)",
+    "release_year":1999,
+    "directors":"{\"Michael Apted\"}",
+    "box_office":361000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":350,
+    "title":"Fast & Furious(2009)",
+    "release_year":2009,
+    "directors":"{\"Justin Lin\"}",
+    "box_office":360000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":171,
+    "title":"Top Gun",
+    "release_year":1986,
+    "directors":"{\"Tony Scott\"}",
+    "box_office":357000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":309,
+    "title":"GoldenEye(1995)",
+    "release_year":1995,
+    "directors":"{\"Martin Campbell\"}",
+    "box_office":356000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":173,
+    "title":"Rain Man",
+    "release_year":1988,
+    "directors":"{\"Barry Levinson\"}",
+    "box_office":354000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":335,
+    "title":"First Class(2011)",
+    "release_year":2011,
+    "directors":"{\"Matthew Vaughn\"}",
+    "box_office":353000000.0,
+    "countries":"{\"United States\",\"United Kingdom\"}"
+  },
+  {
+    "id":310,
+    "title":"Tomorrow Never Dies(1997)",
+    "release_year":1997,
+    "directors":"{\"Roger Spottiswoode\"}",
+    "box_office":339000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":375,
+    "title":"Batman Forever(1995)",
+    "release_year":1995,
+    "directors":"{\"Joel Schumacher\"}",
+    "box_office":336000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":172,
+    "title":"Fatal Attraction",
+    "release_year":1987,
+    "directors":"{\"Adrian Lyne\"}",
+    "box_office":320000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":132,
+    "title":"One Hundred and One Dalmatians",
+    "release_year":1961,
+    "directors":"{\"Wolfgang Reitherman\",\"Hamilton Luske\",\"Clyde Geronimi\"}",
+    "box_office":303000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":336,
+    "title":"X-Men(2000)",
+    "release_year":2000,
+    "directors":"{\"Bryan Singer\"}",
+    "box_office":296000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":56,
+    "title":"The Sound of Music",
+    "release_year":1965,
+    "directors":"{\"Robert Wise\"}",
+    "box_office":287000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":142,
+    "title":"The Sound of Music",
+    "release_year":1965,
+    "directors":"{\"Robert Wise\"}",
+    "box_office":287000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":216,
+    "title":"The Sound of Music",
+    "release_year":1965,
+    "directors":"{\"Robert Wise\"}",
+    "box_office":287000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":363,
+    "title":"The Flash(2023)",
+    "release_year":2023,
+    "directors":"{\"Andy Muschietti\"}",
+    "box_office":271000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":96,
+    "title":"Bambi",
+    "release_year":1942,
+    "directors":"{\"Supervising Director\",\"David D. Hand\",\"Sequence Director\",\"James Algar\",\"Bill Roberts\",\"Norman Wright\",\"Sam Armstrong\",\"Paul Satterfield\",\"Graham Heid\"}",
+    "box_office":267000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":376,
+    "title":"Batman Returns(1992)",
+    "release_year":1992,
+    "directors":"{\"Tim Burton\"}",
+    "box_office":266000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":249,
+    "title":"The Incredible Hulk(2008)",
+    "release_year":2008,
+    "directors":"{\"Louis Leterrier\"}",
+    "box_office":264000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":157,
+    "title":"The Sting",
+    "release_year":1973,
+    "directors":"{\"George Roy Hill\"}",
+    "box_office":257000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":337,
+    "title":"Dark Phoenix(2019)",
+    "release_year":2019,
+    "directors":"{\"Simon Kinberg\"}",
+    "box_office":252000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":155,
+    "title":"The Godfather",
+    "release_year":1972,
+    "directors":"{\"Francis Ford Coppola\"}",
+    "box_office":250000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":218,
+    "title":"The Godfather",
+    "release_year":1972,
+    "directors":"{\"Francis Ford Coppola\"}",
+    "box_office":250000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":377,
+    "title":"Batman & Robin(1997)",
+    "release_year":1997,
+    "directors":"{\"Joel Schumacher\"}",
+    "box_office":238000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":351,
+    "title":"2 Fast 2 Furious(2003)",
+    "release_year":2003,
+    "directors":"{\"John Singleton\"}",
+    "box_office":236000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":160,
+    "title":"Rocky",
+    "release_year":1976,
+    "directors":"{\"John G. Avildsen\"}",
+    "box_office":225000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":163,
+    "title":"Moonraker",
+    "release_year":1979,
+    "directors":"{\"Lewis Gilbert\"}",
+    "box_office":210000000.0,
+    "countries":"{\"United Kingdom\",\"United States\",France}"
+  },
+  {
+    "id":311,
+    "title":"Moonraker(1979)",
+    "release_year":1979,
+    "directors":"{\"Lewis Gilbert\"}",
+    "box_office":210000000.0,
+    "countries":"{\"United Kingdom\",\"United States\",France}"
+  },
+  {
+    "id":373,
+    "title":"Folie à Deux(2024)",
+    "release_year":2024,
+    "directors":"{\"Todd Phillips\"}",
+    "box_office":208000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":352,
+    "title":"The Fast and the Furious(2001)",
+    "release_year":2001,
+    "directors":"{\"Rob Cohen\"}",
+    "box_office":207000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":262,
+    "title":"The Marvels(2023)",
+    "release_year":2023,
+    "directors":"{\"Nia DaCosta\"}",
+    "box_office":206000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":364,
+    "title":"Birds of Prey(2020)",
+    "release_year":2020,
+    "directors":"{\"Cathy Yan\"}",
+    "box_office":205000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":158,
+    "title":"The Towering Inferno",
+    "release_year":1974,
+    "directors":"{\"John Guillermin\"}",
+    "box_office":203000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":164,
+    "title":"Rocky II",
+    "release_year":1979,
+    "directors":"{\"Sylvester Stallone\"}",
+    "box_office":200000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":312,
+    "title":"For Your Eyes Only(1981)",
+    "release_year":1981,
+    "directors":"{\"John Glen\"}",
+    "box_office":195000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":324,
+    "title":"The Living Daylights(1987)",
+    "release_year":1987,
+    "directors":"{\"John Glen\"}",
+    "box_office":191000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":122,
+    "title":"Lady and the Tramp",
+    "release_year":1955,
+    "directors":"{\"Hamilton Luske\",\"Clyde Geronimi\",\"Wilfred Jackson\"}",
+    "box_office":187000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":314,
+    "title":"Octopussy(1983)",
+    "release_year":1983,
+    "directors":"{\"John Glen\"}",
+    "box_office":187000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":313,
+    "title":"The Spy Who Loved Me(1977)",
+    "release_year":1977,
+    "directors":"{\"Lewis Gilbert\"}",
+    "box_office":185000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":112,
+    "title":"Cinderella",
+    "release_year":1950,
+    "directors":"{\"Wilfred Jackson\",\"Hamilton Luske\",\"Clyde Geronimi\"}",
+    "box_office":182000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":151,
+    "title":"Love Story",
+    "release_year":1970,
+    "directors":"{\"Arthur Hiller\"}",
+    "box_office":173000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":365,
+    "title":"Wonder Woman 1984(2020)",
+    "release_year":2020,
+    "directors":"{\"Patty Jenkins\"}",
+    "box_office":169000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":366,
+    "title":"The Suicide Squad(2021)",
+    "release_year":2021,
+    "directors":"{\"James Gunn\"}",
+    "box_office":168000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":273,
+    "title":"Morbius(2022)",
+    "release_year":2022,
+    "directors":"{\"Daniel Espinosa\"}",
+    "box_office":167000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":93,
+    "title":"Pinocchio",
+    "release_year":1940,
+    "directors":"{\"Supervising Directors\",\"Ben Sharpsteen\",\"Hamilton Luske\",\"Sequence Directors\",\"Bill Roberts\",\"Norman Ferguson\",\"Jack Kinney\",\"Wilfred Jackson\",\"T. Hee\"}",
+    "box_office":164000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":316,
+    "title":"Live and Let Die(1973)",
+    "release_year":1973,
+    "directors":"{\"Guy Hamilton\"}",
+    "box_office":161000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":353,
+    "title":"Tokyo Drift(2006)",
+    "release_year":2006,
+    "directors":"{\"Justin Lin\"}",
+    "box_office":159000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":325,
+    "title":"Licence to Kill(1989)",
+    "release_year":1989,
+    "directors":"{\"John Glen\"}",
+    "box_office":156000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":315,
+    "title":"A View to a Kill(1985)",
+    "release_year":1985,
+    "directors":"{\"John Glen\"}",
+    "box_office":152000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":148,
+    "title":"2001: A Space Odyssey",
+    "release_year":1968,
+    "directors":"{\"Stanley Kubrick\"}",
+    "box_office":148000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":128,
+    "title":"Ben-Hur",
+    "release_year":1959,
+    "directors":"{\"William Wyler\"}",
+    "box_office":146000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":318,
+    "title":"Thunderball(1965)",
+    "release_year":1965,
+    "directors":"{\"Terence Young\"}",
+    "box_office":141000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":367,
+    "title":"Shazam! Fury of the Gods(2023)",
+    "release_year":2023,
+    "directors":"{\"David F. Sandberg\"}",
+    "box_office":134000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":368,
+    "title":"Blue Beetle(2023)",
+    "release_year":2023,
+    "directors":"{\"Ángel Manuel Soto\"}",
+    "box_office":130000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":411,
+    "title":"One(2024)",
+    "release_year":2024,
+    "directors":"{\"Josh Cooley\"}",
+    "box_office":129000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":140,
+    "title":"Goldfinger",
+    "release_year":1964,
+    "directors":"{\"Guy Hamilton\"}",
+    "box_office":125000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":319,
+    "title":"Goldfinger(1964)",
+    "release_year":1964,
+    "directors":"{\"Guy Hamilton\"}",
+    "box_office":125000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":58,
+    "title":"The Ten Commandments",
+    "release_year":1956,
+    "directors":"{\"Cecil B. DeMille\"}",
+    "box_office":122000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":125,
+    "title":"The Ten Commandments",
+    "release_year":1956,
+    "directors":"{\"Cecil B. DeMille\"}",
+    "box_office":122000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":154,
+    "title":"Diamonds Are Forever",
+    "release_year":1971,
+    "directors":"{\"Guy Hamilton\"}",
+    "box_office":116000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":320,
+    "title":"Diamonds Are Forever(1971)",
+    "release_year":1971,
+    "directors":"{\"Guy Hamilton\"}",
+    "box_office":116000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":59,
+    "title":"Doctor Zhivago",
+    "release_year":1965,
+    "directors":"{\"David Lean\"}",
+    "box_office":111000000.0,
+    "countries":"{\"United Kingdom\",Italy,\"United States\"}"
+  },
+  {
+    "id":321,
+    "title":"You Only Live Twice(1967)",
+    "release_year":1967,
+    "directors":"{\"Lewis Gilbert\"}",
+    "box_office":111000000.0,
+    "countries":"{\"United Kingdom\",\"United States\",Japan}"
+  },
+  {
+    "id":147,
+    "title":"The Graduate",
+    "release_year":1967,
+    "directors":"{\"Mike Nichols\"}",
+    "box_office":104000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":141,
+    "title":"Mary Poppins",
+    "release_year":1964,
+    "directors":"{\"Robert Stevenson\"}",
+    "box_office":103000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":150,
+    "title":"Butch Cassidy and the Sundance Kid",
+    "release_year":1969,
+    "directors":"{\"George Roy Hill\"}",
+    "box_office":102000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":274,
+    "title":"Madame Web(2024)",
+    "release_year":2024,
+    "directors":"{\"S. J. Clarkson\"}",
+    "box_office":100000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":317,
+    "title":"The Man with the Golden Gun(1974)",
+    "release_year":1974,
+    "directors":"{\"Guy Hamilton\"}",
+    "box_office":97000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":117,
+    "title":"Peter Pan",
+    "release_year":1953,
+    "directors":"{\"Hamilton Luske\",\"Clyde Geronimi\",\"Wilfred Jackson\"}",
+    "box_office":87000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":153,
+    "title":"Fiddler on the Roof",
+    "release_year":1971,
+    "directors":"{\"Norman Jewison\"}",
+    "box_office":83000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":326,
+    "title":"On Her Majesty's Secret Service(1969)",
+    "release_year":1969,
+    "directors":"{\"Peter R. Hunt\"}",
+    "box_office":82000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":138,
+    "title":"From Russia with Love",
+    "release_year":1963,
+    "directors":"{\"Terence Young\"}",
+    "box_office":79000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":322,
+    "title":"From Russia with Love(1963)",
+    "release_year":1963,
+    "directors":"{\"Terence Young\"}",
+    "box_office":79000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":152,
+    "title":"The French Connection",
+    "release_year":1971,
+    "directors":"{\"William Friedkin\"}",
+    "box_office":75000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":139,
+    "title":"My Fair Lady",
+    "release_year":1964,
+    "directors":"{\"George Cukor\"}",
+    "box_office":72000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":134,
+    "title":"Lawrence of Arabia",
+    "release_year":1962,
+    "directors":"{\"David Lean\"}",
+    "box_office":70000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":103,
+    "title":"Song of the South",
+    "release_year":1946,
+    "directors":"{\"Live action:\",\"Harve Foster\",Animation:,\"Wilfred Jackson\"}",
+    "box_office":65000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":275,
+    "title":"Kraven the Hunter(2024)",
+    "release_year":2024,
+    "directors":"{\"J.C. Chandor\"}",
+    "box_office":62000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":130,
+    "title":"Spartacus",
+    "release_year":1960,
+    "directors":"{\"Stanley Kubrick\"}",
+    "box_office":60000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":323,
+    "title":"Dr. No(1962)",
+    "release_year":1962,
+    "directors":"{\"Terence Young\"}",
+    "box_office":59000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":149,
+    "title":"Funny Girl",
+    "release_year":1968,
+    "directors":"{\"William Wyler\"}",
+    "box_office":58000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":137,
+    "title":"Cleopatra",
+    "release_year":1963,
+    "directors":"{\"Joseph L. Mankiewicz\"}",
+    "box_office":57000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":61,
+    "title":"The Birth of a Nation",
+    "release_year":1915,
+    "directors":"{\"D. W. Griffith\"}",
+    "box_office":50000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":131,
+    "title":"Psycho",
+    "release_year":1960,
+    "directors":"{\"Alfred Hitchcock\"}",
+    "box_office":50000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":135,
+    "title":"How the West Was Won",
+    "release_year":1962,
+    "directors":"{\"Henry Hathaway\",\"John Ford\",\"George Marshall\"}",
+    "box_office":50000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":136,
+    "title":"The Longest Day",
+    "release_year":1962,
+    "directors":"{\"British & French:\",\"Ken Annakin\",American:,\"Andrew Marton\",German:,\"Bernhard Wicki\"}",
+    "box_office":50000000.0,
+    "countries":"{\"United States\", \"United Kingdom\"}"
+  },
+  {
+    "id":214,
+    "title":"The Birth of a Nation",
+    "release_year":1915,
+    "directors":"{\"D. W. Griffith\"}",
+    "box_office":50000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":133,
+    "title":"West Side Story",
+    "release_year":1961,
+    "directors":"{\"Robert Wise\",\"Jerome Robbins\"}",
+    "box_office":44000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":115,
+    "title":"This Is Cinerama",
+    "release_year":1952,
+    "directors":"{\"Mike Todd\",\"Michael Todd\",Jr.,\"Walter A. Thompson\",\"Fred Rickey\"}",
+    "box_office":41000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":101,
+    "title":"Mom and Dad",
+    "release_year":1945,
+    "directors":"{\"William Beaudine\"}",
+    "box_office":40000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":129,
+    "title":"Swiss Family Robinson",
+    "release_year":1960,
+    "directors":"{\"Ken Annakin\"}",
+    "box_office":40000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":119,
+    "title":"Rear Window",
+    "release_year":1954,
+    "directors":"{\"Alfred Hitchcock\"}",
+    "box_office":37000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":116,
+    "title":"The Greatest Show on Earth",
+    "release_year":1952,
+    "directors":"{\"Cecil B. DeMille\"}",
+    "box_office":36000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":118,
+    "title":"The Robe",
+    "release_year":1953,
+    "directors":"{\"Henry Koster\"}",
+    "box_office":36000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":143,
+    "title":"The Bible: In the Beginning",
+    "release_year":1966,
+    "directors":"{\"John Huston\"}",
+    "box_office":34000000.0,
+    "countries":"{Italy,\"United States\"}"
+  },
+  {
+    "id":144,
+    "title":"Hawaii",
+    "release_year":1966,
+    "directors":"{\"George Roy Hill\"}",
+    "box_office":34000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":145,
+    "title":"Who's Afraid of Virginia Woolf?",
+    "release_year":1966,
+    "directors":"{\"Mike Nichols\"}",
+    "box_office":33000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":120,
+    "title":"White Christmas",
+    "release_year":1954,
+    "directors":"{\"Michael Curtiz\"}",
+    "box_office":32000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":126,
+    "title":"The Bridge on the River Kwai",
+    "release_year":1957,
+    "directors":"{\"David Lean\"}",
+    "box_office":30000000.0,
+    "countries":"{\"United Kingdom\",\"United States\"}"
+  },
+  {
+    "id":123,
+    "title":"Cinerama Holiday",
+    "release_year":1955,
+    "directors":"{\"Robert L. Bendick\",\"Philippe De Lacy\"}",
+    "box_office":29000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":121,
+    "title":"20,000 Leagues Under the Sea",
+    "release_year":1954,
+    "directors":"{\"Richard Fleischer\"}",
+    "box_office":28000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":111,
+    "title":"Samson and Delilah",
+    "release_year":1949,
+    "directors":"{\"Cecil B. DeMille\"}",
+    "box_office":25000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":104,
+    "title":"The Best Years of Our Lives",
+    "release_year":1946,
+    "directors":"{\"William Wyler\"}",
+    "box_office":23000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":102,
+    "title":"The Bells of St. Mary's",
+    "release_year":1945,
+    "directors":"{\"Leo McCarey\"}",
+    "box_office":21000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":114,
+    "title":"Quo Vadis",
+    "release_year":1951,
+    "directors":"{\"Mervyn LeRoy\"}",
+    "box_office":21000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":124,
+    "title":"Mister Roberts",
+    "release_year":1955,
+    "directors":"{\"John Ford\",\"Mervyn LeRoy\",\"Joshua Logan\",(uncredited)}",
+    "box_office":21000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":105,
+    "title":"Duel in the Sun",
+    "release_year":1946,
+    "directors":"{\"King Vidor\"}",
+    "box_office":20000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":71,
+    "title":"The Big Parade",
+    "release_year":1925,
+    "directors":"{\"King Vidor\"}",
+    "box_office":18000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":98,
+    "title":"For Whom the Bell Tolls",
+    "release_year":1943,
+    "directors":"{\"Sam Wood\"}",
+    "box_office":17000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":127,
+    "title":"South Pacific",
+    "release_year":1958,
+    "directors":"{\"Joshua Logan\"}",
+    "box_office":17000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":64,
+    "title":"Mickey",
+    "release_year":1918,
+    "directors":"{\"F. Richard Jones\",\"James Young\"}",
+    "box_office":16450000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":113,
+    "title":"King Solomon's Mines",
+    "release_year":1950,
+    "directors":"{\"Compton Bennett\",\"Andrew Marton\"}",
+    "box_office":15000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":79,
+    "title":"Frankenstein",
+    "release_year":1931,
+    "directors":"{\"James Whale\"}",
+    "box_office":12000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":99,
+    "title":"This Is the Army",
+    "release_year":1943,
+    "directors":"{\"Michael Curtiz\"}",
+    "box_office":10445000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":72,
+    "title":"Ben-Hur",
+    "release_year":1925,
+    "directors":"{\"Fred Niblo\",Uncredited:,\"Charles Brabin\"}",
+    "box_office":10000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":82,
+    "title":"King Kong",
+    "release_year":1933,
+    "directors":"{\"Merian C. Cooper\",\"Ernest B. Schoedsack\"}",
+    "box_office":10000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":110,
+    "title":"The Snake Pit",
+    "release_year":1948,
+    "directors":"{\"Anatole Litvak\"}",
+    "box_office":10000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":67,
+    "title":"The Four Horsemen of the Apocalypse",
+    "release_year":1921,
+    "directors":"{\"Rex Ingram\"}",
+    "box_office":9000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":95,
+    "title":"Sergeant York",
+    "release_year":1941,
+    "directors":"{\"Howard Hawks\"}",
+    "box_office":8000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":97,
+    "title":"Mrs. Miniver",
+    "release_year":1942,
+    "directors":"{\"William Wyler\"}",
+    "box_office":8000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":66,
+    "title":"Way Down East",
+    "release_year":1920,
+    "directors":"{\"D. W. Griffith\"}",
+    "box_office":7500000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":107,
+    "title":"Unconquered",
+    "release_year":1947,
+    "directors":"{\"Cecil B. DeMille\"}",
+    "box_office":6665592.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":100,
+    "title":"Going My Way",
+    "release_year":1944,
+    "directors":"{\"Leo McCarey\"}",
+    "box_office":6000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":108,
+    "title":"Easter Parade",
+    "release_year":1948,
+    "directors":"{\"Charles Walters\"}",
+    "box_office":6000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":75,
+    "title":"The Singing Fool",
+    "release_year":1928,
+    "directors":"{\"Lloyd Bacon\"}",
+    "box_office":5916000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":89,
+    "title":"San Francisco",
+    "release_year":1936,
+    "directors":"{\"W. S. Van Dyke\"}",
+    "box_office":5000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":94,
+    "title":"Boom Town",
+    "release_year":1940,
+    "directors":"{\"Jack Conway\"}",
+    "box_office":5000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":106,
+    "title":"Forever Amber",
+    "release_year":1947,
+    "directors":"{\"Otto Preminger\"}",
+    "box_office":5000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":109,
+    "title":"The Red Shoes",
+    "release_year":1948,
+    "directors":"{\"Michael Powell\",\"Emeric Pressburger\"}",
+    "box_office":5000000.0,
+    "countries":"{\"United Kingdom\"}"
+  },
+  {
+    "id":69,
+    "title":"The Covered Wagon",
+    "release_year":1923,
+    "directors":"{\"James Cruze\"}",
+    "box_office":4000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":76,
+    "title":"The Broadway Melody",
+    "release_year":1929,
+    "directors":"{\"Harry Beaumont\"}",
+    "box_office":4000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":80,
+    "title":"City Lights",
+    "release_year":1931,
+    "directors":"{\"Charlie Chaplin\"}",
+    "box_office":4000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":88,
+    "title":"Mutiny on the Bounty",
+    "release_year":1935,
+    "directors":"{\"Frank Lloyd\"}",
+    "box_office":4000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":378,
+    "title":"The Killing Joke(2016)",
+    "release_year":2016,
+    "directors":"{\"Sam Liu\"}",
+    "box_office":4000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":74,
+    "title":"Wings",
+    "release_year":1927,
+    "directors":"{\"William A. Wellman\"}",
+    "box_office":3000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":78,
+    "title":"All Quiet on the Western Front",
+    "release_year":1930,
+    "directors":"{\"Lewis Milestone\"}",
+    "box_office":3000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":380,
+    "title":"Batman: The Movie(1966)*R",
+    "release_year":1966,
+    "directors":"{\"Leslie H. Martinson\"}",
+    "box_office":3000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":81,
+    "title":"The Sign of the Cross",
+    "release_year":1932,
+    "directors":"{\"Cecil B. DeMille\"}",
+    "box_office":2738993.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":68,
+    "title":"Douglas Fairbanks in Robin Hood",
+    "release_year":1922,
+    "directors":"{\"Allan Dwan\"}",
+    "box_office":2500000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":83,
+    "title":"I'm No Angel",
+    "release_year":1933,
+    "directors":"{\"Wesley Ruggles\"}",
+    "box_office":2250000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":91,
+    "title":"You Can't Take It with You",
+    "release_year":1938,
+    "directors":"{\"Frank Capra\"}",
+    "box_office":2137575.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":70,
+    "title":"The Sea Hawk",
+    "release_year":1924,
+    "directors":"{\"Frank Lloyd\"}",
+    "box_office":2000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":73,
+    "title":"For Heaven's Sake",
+    "release_year":1926,
+    "directors":"{\"Sam Taylor\"}",
+    "box_office":2000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":77,
+    "title":"Sunny Side Up",
+    "release_year":1929,
+    "directors":"{\"David Butler\"}",
+    "box_office":2000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":85,
+    "title":"She Done Him Wrong",
+    "release_year":1933,
+    "directors":"{\"Lowell Sherman\"}",
+    "box_office":2000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":86,
+    "title":"The Merry Widow",
+    "release_year":1934,
+    "directors":"{\"Ernst Lubitsch\"}",
+    "box_office":2000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":87,
+    "title":"It Happened One Night",
+    "release_year":1934,
+    "directors":"{\"Frank Capra\"}",
+    "box_office":2000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":62,
+    "title":"Intolerance",
+    "release_year":1916,
+    "directors":"{\"D. W. Griffith\"}",
+    "box_office":1000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":63,
+    "title":"Cleopatra",
+    "release_year":1917,
+    "directors":"{\"J. Gordon Edwards\"}",
+    "box_office":1000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":65,
+    "title":"The Miracle Man",
+    "release_year":1919,
+    "directors":"{\"George Loane Tucker\"}",
+    "box_office":1000000.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":381,
+    "title":"Return of the Caped Crusaders(2016)",
+    "release_year":2016,
+    "directors":"{\"Rick Morales\"}",
+    "box_office":57343.0,
+    "countries":"{\"United States\"}"
+  },
+  {
+    "id":379,
+    "title":"Batman and Harley Quinn(2017)",
+    "release_year":2017,
+    "directors":"{\"Sam Liu\"}",
+    "box_office":6448.0,
+    "countries":"{\"United States\"}"
+  }
+]
